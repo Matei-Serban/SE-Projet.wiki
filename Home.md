@@ -8,7 +8,7 @@ Le labyrinthe est compose des chemins et des murs qui séparent les vois d'accè
 
 Ce jeu  est utilisé  en général pour les enfants, pour développer leur capacité d’orientation et leur mémoire visuelle. Nous avons crée un programme qui calcule la route le plus courte qui permet de traverser du A aux B.
 Comment  ça marche ?
-Notre labyrinthe est compose dans un chaine de caractères qui forme une matrice aven n lignes  et m colonnes. Le programme calcule a chaque moment les possibilités de parcourir la matrice avec les threads. Il a comme point de départ le point A et comme point d’arrive le point B.
+Notre labyrinthe est compose dans un chaine de caractères qui forme une matrice aven n lignes  et m colonnes. Le programme calcule a chaque moment les possibilités de parcourir la matrice. Il a comme point de départ le point A et comme point d’arrive le point B.
 On a utilisé :
 0 – pour les murs
 Espace – pour les routes possibles 
@@ -22,4 +22,4 @@ Y – pour la position de y
 n- pour le nombre des lignes
 m- pour le nombre des colonnes
 On a créé une méthode qui  vérifie si les éléments de la matrice sont déjà vus et si on a des murs dans l’itinéraire choisi. Elle affiche la plus court route qui trouve la solution du jeu.
-On a utilise des threads pour ce programme. On a un thread pour la position initiale (le point de départ A) qui se divise en deux sous – threads le moment quand une cellule de labyrinthe a plusieurs possibilités de sortie. Les threads formes par division peut être divise ils même si la situation se répète. Quand un des threads trouve une solution valable, le programme s’arrête là. 
+On a le point de départ A pour la position initiale et x pour le route. Le moment quand une cellule de labyrinthe a plusieurs possibilités de sortie l'algorithme les vérifie. Quand le fonction trouve une solution valable, le programme s’arrête là. 
